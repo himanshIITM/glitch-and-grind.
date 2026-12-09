@@ -7,6 +7,7 @@
 <meta name="description" content="5-star PS5 & PS4 gaming cafe in Sonatalab, Paharia, Varanasi. GTA VI, couple games, movie nights and great food. Book your slot on WhatsApp.">
 <meta property="og:title" content="Glitch & Grind Gaming Cafe, Varanasi">
 <meta property="og:description" content="PS5 & PS4 gaming, GTA VI, couple games and food. Book your slot on WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1607853202273-797f1c22a38e?w=1200&amp;q=70&amp;auto=format&amp;fit=crop">
 <meta name="theme-color" content="#0A0A0F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +20,7 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui
 a{color:var(--lime);text-decoration:none}
 h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-section{padding:64px 0}
+section.wrap{padding-top:72px;padding-bottom:72px}
 .eyebrow{margin:0 0 12px;color:var(--lime);font-size:14px;font-weight:600;letter-spacing:.14em}
 .eyebrow.pink{color:var(--pink)}
 h2{font-size:clamp(34px,4vw,52px);line-height:1.05;margin-bottom:40px}
@@ -121,10 +122,31 @@ input.err{border-color:var(--pink)}
 .hrow span:first-child{color:var(--soft)}
 .hrow.today{background:#1E2410;color:var(--lime);font-weight:600;border-radius:12px;padding:12px 14px;margin:0 -14px;border:0}
 .hrow.today span:first-child{color:var(--lime)}
+.hero-photo{position:relative;border-radius:28px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/5;background:#16161F}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,15,0) 55%,rgba(10,10,15,.85))}
+.hero-cap{position:absolute;left:24px;right:24px;bottom:22px;z-index:1;display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.mono{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.18em;color:var(--lime)}
+.card{padding:0;overflow:hidden}
+.card .pic{aspect-ratio:16/10;overflow:hidden;background:#1A1A24}
+.card .pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.card:hover .pic img{transform:scale(1.06)}
+.card .body{padding:24px 26px 28px;display:flex;flex-direction:column;gap:12px}
+.banner{position:relative;border-radius:32px;overflow:hidden;min-height:380px;display:flex;align-items:flex-end;border:1px solid var(--line)}
+.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.banner::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,15,.92) 0%,rgba(10,10,15,.6) 50%,rgba(10,10,15,.15))}
+.banner .in{position:relative;padding:clamp(28px,5vw,56px);max-width:560px;display:flex;flex-direction:column;gap:16px}
+.foods{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-bottom:24px}
+.food{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/3;border:1px solid var(--line)}
+.food img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.food:hover img{transform:scale(1.06)}
+.food::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,15,0) 50%,rgba(10,10,15,.9))}
+.food figcaption{position:absolute;left:18px;right:18px;bottom:16px;z-index:1;display:flex;justify-content:space-between;align-items:baseline;font-weight:600;font-size:18px}
+.food figcaption span{color:var(--lime);font-weight:700}
 footer{border-top:1px solid #1E1E2C;color:#8A8AA3;font-size:14px}
 footer .wrap{padding:28px 24px 96px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 .wa-float{position:fixed;right:20px;bottom:20px;z-index:20;width:58px;height:58px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(37,211,102,.4)}
-@media (max-width:640px){.links{display:none}.float{display:none}section{padding:48px 0}}
+@media (max-width:640px){.links{display:none}.float{display:none}section.wrap{padding-top:48px;padding-bottom:48px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -164,59 +186,40 @@ footer .wrap{padding:28px 24px 96px;display:flex;flex-wrap:wrap;gap:12px;justify
 </div>
 </div>
 <div class="hero-art">
-<svg role="img" aria-label="Neon game controller artwork" viewBox="0 0 480 560">
-<defs>
-<radialGradient id="gGlow" cx="50%" cy="58%" r="55%"><stop offset="0" stop-color="#2A3A08"/><stop offset=".55" stop-color="#12130F"/><stop offset="1" stop-color="#0D0D13"/></radialGradient>
-<filter id="gBlur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="9"/></filter>
-<pattern id="gGrid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1C1C28" stroke-width="1"/></pattern>
-</defs>
-<rect width="480" height="560" fill="url(#gGlow)"/>
-<rect width="480" height="560" fill="url(#gGrid)" opacity=".6"/>
-<circle cx="240" cy="330" r="150" fill="#C8FF2E" opacity=".08" filter="url(#gBlur)"/>
-<g transform="translate(6 0)" opacity=".55"><path d="M130 262C92 262 70 300 62 350C54 410 68 458 104 464C132 468 148 440 168 410H312C332 440 348 468 376 464C412 458 426 410 418 350C410 300 388 262 350 262Z" fill="none" stroke="#FF3D8B" stroke-width="4"/></g>
-<path d="M130 262C92 262 70 300 62 350C54 410 68 458 104 464C132 468 148 440 168 410H312C332 440 348 468 376 464C412 458 426 410 418 350C410 300 388 262 350 262Z" fill="#14141C" stroke="#C8FF2E" stroke-width="4" filter="url(#gBlur)" opacity=".7"/>
-<path d="M130 262C92 262 70 300 62 350C54 410 68 458 104 464C132 468 148 440 168 410H312C332 440 348 468 376 464C412 458 426 410 418 350C410 300 388 262 350 262Z" fill="#14141C" stroke="#C8FF2E" stroke-width="3"/>
-<path d="M118 318h20v-20h16v20h20v16h-20v20h-16v-20h-20z" fill="none" stroke="#F4F4F8" stroke-width="3" stroke-linejoin="round"/>
-<circle cx="350" cy="300" r="11" fill="none" stroke="#C8FF2E" stroke-width="3"/>
-<circle cx="376" cy="326" r="11" fill="none" stroke="#FF3D8B" stroke-width="3"/>
-<circle cx="324" cy="326" r="11" fill="none" stroke="#F4F4F8" stroke-width="3"/>
-<circle cx="350" cy="352" r="11" fill="none" stroke="#C8FF2E" stroke-width="3"/>
-<circle cx="190" cy="378" r="22" fill="#0A0A0F" stroke="#3A3A55" stroke-width="3"/>
-<circle cx="290" cy="378" r="22" fill="#0A0A0F" stroke="#3A3A55" stroke-width="3"/>
-<rect x="214" y="296" width="52" height="10" rx="5" fill="#FF3D8B"/>
-<rect x="0" y="318" width="480" height="6" fill="#FF3D8B" opacity=".18"/>
-<rect x="40" y="430" width="120" height="4" fill="#C8FF2E" opacity=".35"/>
-<rect x="330" y="240" width="110" height="4" fill="#FF3D8B" opacity=".4"/>
-<text x="40" y="84" fill="#C8FF2E" font-family="JetBrains Mono, monospace" font-size="16" letter-spacing="3">PLAYER 1 READY</text>
-<rect class="blink" x="210" y="70" width="10" height="18" fill="#C8FF2E"/>
-<text x="40" y="116" fill="#6E6E88" font-family="JetBrains Mono, monospace" font-size="13" letter-spacing="2">SONATALAB · VARANASI</text>
-<text x="40" y="520" fill="#F4F4F8" font-family="Space Grotesk, sans-serif" font-size="40" font-weight="700">GLITCH <tspan fill="#C8FF2E">&amp;</tspan> GRIND</text>
-</svg>
+<div class="hero-photo">
+<img src="https://images.unsplash.com/photo-1607853202273-797f1c22a38e?w=1000&amp;q=70&amp;auto=format&amp;fit=crop" alt="PS5 console and controller under neon light" fetchpriority="high">
+<div class="hero-cap"><div><div class="mono">PLAYER 1 READY<span class="blink">_</span></div><div style="font-family:'Space Grotesk';font-size:28px;font-weight:700;margin-top:6px">PS5 · PS4 · AC Lounge</div></div></div>
+</div>
 <div class="float" style="left:-14px;top:150px;background:var(--pink);color:var(--bg);padding:12px 16px;font-size:15px;box-shadow:0 12px 40px rgba(255,61,139,.35)">Now playing: GTA VI</div>
 <div class="float" style="right:-10px;top:40px;background:var(--text);color:var(--bg);padding:10px 14px;font-size:14px;font-weight:600">★ 5.0 on Google</div>
 </div>
 </section>
 
-<!-- Cafe photos: put your images in an "images" folder and replace each figure's text with <img src="images/setup.jpg" alt="..."> -->
-<section class="wrap" style="padding-top:0;padding-bottom:24px">
-<div class="gallery">
-<figure>Gaming setup photo</figure>
-<figure>Burger / food photo</figure>
-<figure>Friends gaming photo</figure>
-</div>
-</section>
+<!-- Photos are free stock images from Unsplash. Replace with real cafe photos anytime (see README). -->
+
 
 <section id="games" class="wrap">
 <p class="eyebrow">WHAT'S ON</p>
 <h2>Pick your vibe</h2>
 <div class="grid">
-<div class="card"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#C8FF2E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/></svg><h3>GTA VI on PS5</h3><p>AAA titles on PS5 and PS4. Guests call us the best spot in town for GTA VI.</p></div>
-<div class="card"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FF3D8B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg><h3>Couple games</h3><p>Games made for two. A date that's actually fun, with food on the side.</p></div>
-<div class="card"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#C8FF2E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4M10 9l4 2-4 2z"/></svg><h3>Movie nights</h3><p>Not in the mood to game? Watch a movie with friends on the big screen.</p></div>
-<div class="card"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FF3D8B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="9" r="2.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M15 14.5a5 5 0 0 1 6.5 5"/></svg><h3>Squad &amp; birthdays</h3><p>Multiplayer with the gang, birthday hangouts and loyalty rewards for regulars.</p></div>
+<div class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1635048424329-a9bfb146d7aa?w=800&amp;q=70&amp;auto=format&amp;fit=crop" alt="PS5 console and controller" loading="lazy"></div><div class="body"><h3>GTA VI on PS5</h3><p>AAA titles on PS5 and PS4. Guests call us the best spot in town for GTA VI.</p></div></div>
+<div class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1617950513168-23f517361f3f?w=800&amp;q=70&amp;auto=format&amp;fit=crop" alt="Couple playing video games together" loading="lazy"></div><div class="body"><h3>Couple games</h3><p>Games made for two. A date that's actually fun, with food on the side.</p></div></div>
+<div class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1692188071339-2825a8a997f1?w=800&amp;q=70&amp;auto=format&amp;fit=crop" alt="Friends watching a movie on a big screen" loading="lazy"></div><div class="body"><h3>Movie nights</h3><p>Not in the mood to game? Watch a movie with friends on the big screen.</p></div></div>
+<div class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=800&amp;q=70&amp;auto=format&amp;fit=crop" alt="Two friends playing a football game" loading="lazy"></div><div class="body"><h3>Squad &amp; birthdays</h3><p>Multiplayer with the gang, birthday hangouts and loyalty rewards for regulars.</p></div></div>
 </div>
 </section>
 
+<section class="wrap" style="padding-top:0">
+<div class="banner">
+<img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=1600&amp;q=70&amp;auto=format&amp;fit=crop" alt="Two players with controllers in front of a TV" loading="lazy">
+<div class="in">
+<p class="eyebrow" style="margin:0">SQUAD UP</p>
+<h2 style="margin:0;font-size:clamp(30px,4vw,46px)">Bring the gang. We'll bring the controllers.</h2>
+<p class="muted" style="margin:0;font-size:17px;line-height:1.6;color:#C9C9DA">Birthdays, weekend sessions or a quick match after college. Book a station for your whole group in one go.</p>
+<div class="row"><a href="#book" class="btn btn-lime">Book for your squad</a></div>
+</div>
+</div>
+</section>
 <!-- PRICES: change the numbers here AND in the PRICES block inside the <script> at the bottom -->
 <section id="pricing" class="wrap">
 <p class="eyebrow">PRICING</p>
@@ -233,8 +236,13 @@ footer .wrap{padding:28px 24px 96px;display:flex;flex-wrap:wrap;gap:12px;justify
 <p class="eyebrow pink">THE KITCHEN</p>
 <h2 style="margin-bottom:12px">Fuel for the grind</h2>
 <p class="muted" style="margin:0 0 36px;font-size:17px">One regular says our burger made him forget the big chains. Try it and decide.</p>
+<div class="foods">
+<figure class="food" style="margin:0"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&amp;q=70&amp;auto=format&amp;fit=crop" alt="Loaded burger" loading="lazy"><figcaption>Signature burger<span>₹79</span></figcaption></figure>
+<figure class="food" style="margin:0"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&amp;q=70&amp;auto=format&amp;fit=crop" alt="Pizza" loading="lazy"><figcaption>Large pizza<span>₹199</span></figcaption></figure>
+<figure class="food" style="margin:0"><img src="https://images.unsplash.com/photo-1694923450868-b432a8ee52aa?w=800&amp;q=70&amp;auto=format&amp;fit=crop" alt="Momos with chutney" loading="lazy"><figcaption>Momos<span>₹60</span></figcaption></figure>
+</div>
 <div class="menu">
-<div class="item"><div><b>Signature burger <span style="color:var(--pink);font-size:12px;font-weight:700;margin-left:6px">FAN FAV</span></b><small>Crispy, loaded, legendary</small></div><span class="cost">₹79</span></div>
+<div class="item"><div><b>Signature burger <span style="color:var(--pink);font-size:12px;font-weight:700;margin-left:6px;white-space:nowrap">FAN FAV</span></b><small>Crispy, loaded, legendary</small></div><span class="cost">₹79</span></div>
 <div class="item"><div><b>Large pizza</b><small>Share it with the squad</small></div><span class="cost">₹199</span></div>
 <div class="item"><div><b>Momos</b><small>Steamed or fried</small></div><span class="cost">₹60</span></div>
 <div class="item"><div><b>Sandwich</b><small>Quick bite between rounds</small></div><span class="cost">₹60</span></div>
@@ -316,7 +324,7 @@ Book on WhatsApp</button>
 </section>
 </main>
 
-<footer><div class="wrap"><span>© <span id="yr"></span> Glitch &amp; Grind Gaming Cafe, Sonatalab, Varanasi</span><a href="https://www.instagram.com/glitchygrind/" target="_blank" rel="noopener" style="color:var(--soft)">Follow @glitchygrind</a></div></footer>
+<footer><div class="wrap"><span>© <span id="yr"></span> Glitch &amp; Grind Gaming Cafe, Sonatalab, Varanasi</span><span>Photos: <a href="https://unsplash.com" target="_blank" rel="noopener" style="color:var(--soft)">Unsplash</a> · <a href="https://www.instagram.com/glitchygrind/" target="_blank" rel="noopener" style="color:var(--soft)">Follow @glitchygrind</a></span></div></footer>
 
 <script>
 // ===== EDIT HERE =====
